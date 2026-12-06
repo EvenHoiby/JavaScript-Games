@@ -2,7 +2,7 @@
 
 A collection of small browser games made with HTML, CSS and JavaScript. I made this project to practise what I've learned so far.
 
-**Play it here:** [evenhoiby.github.io/JavaTest](https://evenhoiby.github.io/JavaScript-Games/)
+**Play it here:** [evenhoiby.github.io/JavaScript-Games](https://evenhoiby.github.io/JavaScript-Games/)
 
 ## Games
 
