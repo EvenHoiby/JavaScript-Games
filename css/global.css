@@ -1,13 +1,18 @@
 body {
     margin: 0;
     padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
     background-color: #f5f3ee;
     display: flex;
     flex-direction: column;
     min-height: 100vh;
 }
+button, input {
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
 
 
+/* Header */
 header {
     display: flex;
     flex-direction: row;
@@ -16,13 +21,27 @@ header {
     background-color: #003366;
     position: fixed;
     width: 100%;
-    padding: 5px 0;
+    padding: 8px 0;
     z-index: 10;
+    border-bottom: 3px solid #5b88b5;
+    box-shadow: 0px 2px 5px #00336640;
+}
+#logoAndTitle {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    margin-left: 20px;
 }
 #logo {
     width: 50px;
     height: 50px;
-    margin-left: 10px;
+}
+#siteTitle {
+    margin: 0;
+    color: #f5f3ee;
+    font-size: 22px;
+    font-weight: bold;
 }
 header ul {
     padding: 0;
@@ -30,8 +49,8 @@ header ul {
     display: flex;
     flex-direction: row;
     justify-content: center;
-    gap: 30px;
-    margin-right: 10px;
+    gap: 10px;
+    margin-right: 20px;
 }
 header ul li {
     margin: 0;
@@ -42,10 +61,16 @@ header ul li {
     color: #f5f3ee;
     text-decoration: none;
     margin: 0;
-    padding: 0;
+    padding: 6px 14px;
+    border-radius: 20px;
+    transition: background-color 0.2s;
+}
+.navText:hover {
+    background-color: #5b88b5;
 }
 
 
+/* Games */
 main {
     display: flex;
     align-items: center;
@@ -55,19 +80,52 @@ main {
     gap: 20px;
 }
 .game {
-    background-color: #d5d5d4;
-    height: 600px;
+    padding-top: 70px;
     max-width: 600px;
     width: 100%;
-    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gameTitle {
+    margin: 0;
+    margin-bottom: 15px;
+    padding: 6px 30px;
+    background-color: #003366;
+    color: #f5f3ee;
+    border-radius: 20px;
+    font-size: 24px;
+    text-align: center;
 }
 
 
+/* Footer */
 footer {
     display: flex;
     justify-content: center;
     background-color: #003366;
+    border-top: 3px solid #5b88b5;
+    margin-top: 40px;
 }
 footer p {
     color: #f5f3ee;
+}
+
+
+/* Smaller screens */
+@media (max-width: 800px) {
+    header {
+        flex-direction: column;
+        gap: 8px;
+    }
+    #logoAndTitle {
+        margin-left: 0;
+    }
+    header ul {
+        margin-right: 0;
+        flex-wrap: wrap;
+    }
+    .game {
+        padding-top: 130px;
+    }
 }
